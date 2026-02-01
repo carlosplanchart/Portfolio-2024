@@ -26,7 +26,7 @@ export class AboutComponent implements OnInit {
   }
 
   calculateWorkExperienceYears(): number {
-    const startDate = new Date('2022-10-01');
+    const startDate = new Date('2022-08-01');
     const currentDate = new Date();
     
     const totalMonths = (currentDate.getFullYear() - startDate.getFullYear()) * 12
