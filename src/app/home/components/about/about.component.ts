@@ -32,8 +32,8 @@ export class AboutComponent implements OnInit {
     const totalMonths = (currentDate.getFullYear() - startDate.getFullYear()) * 12
       + currentDate.getMonth() - startDate.getMonth();
 
-    const years = totalMonths / 12;
-    return parseFloat((years).toFixed(1)); // Ensure the result is up to 2 decimal places
+    // Whole years only, so the page reads "over 4 years" until a full 5 is reached
+    return Math.floor(totalMonths / 12);
   }
 
 }

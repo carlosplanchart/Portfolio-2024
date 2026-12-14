@@ -1,225 +1,27 @@
 <section class="site-section services-section bg-light block__62849" id="skills-section">
-    <div class="container">
-      <div class="row mb-5">
-        <div class="col-12 text-center" data-aos="fade">
-          <h3 class="section-title-sub text-primary">Tech. & Design</h3>
-          <h2 class="section-title mb-3">Skills</h2>
-        </div>
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-12 text-center" data-aos="fade">
+        <h3 class="section-title-sub text-primary">Tech. & Design</h3>
+        <h2 class="section-title mb-3">Skills</h2>
       </div>
-      <div class="row">
-        <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-4 mb-lg-5">
-
-          <a class="block__16443 text-center d-block">
-            <span class="custom-icon mx-auto"><span class="icon-code d-block"></span></span>
-            <h3>Web Design & Algorithms</h3>
-            <p>I enjoy making responsive websites written with clean code principles in mind and following ECMA6 conventions.
-            </p>
-            <!-- <span class="custom-icon"><span class="icon-line-mobile mr-3"></span></span> -->
-            <div class="services-social">
-              <img [src]="htmlSrc"
-              data-toggle="tooltip" data-placement="top" title="HTML5"
-              (mouseover)="htmlSrc = './assets/icons/html-icon_hover.svg'"
-              (mouseout)="htmlSrc = './assets/icons/html-icon.svg'"
-              >
-              <img [src]="cssSrc"
-              data-toggle="tooltip" data-placement="top" title="CSS3"
-              (mouseover)="cssSrc = './assets/icons/css-icon_hover.svg'"
-              (mouseout)="cssSrc = './assets/icons/css-icon.svg'" >
-              <img [src]="jsSrc"
-              data-toggle="tooltip" data-placement="top" title="JavaScript"
-              data-animation="true"
-              (mouseover)="jsSrc = './assets/icons/javascript-icon_hover.svg'"
-              (mouseout)="jsSrc = './assets/icons/javascript-icon.svg'"
-              >
-              <img [src]="tsSrc"
-              data-toggle="tooltip" data-placement="top" title="typeScript"
-              (mouseover)="tsSrc = './assets/icons/typescript-icon_hover.svg'"
-              (mouseout)="tsSrc = './assets/icons/typescript-icon.svg'"
-              >
-
-              <img [src]="pythonSrc"
-              data-toggle="tooltip" data-placement="top" title="Python"
-              (mouseover)="pythonSrc = './assets/icons/python-icon_hover.svg'"
-              (mouseout)="pythonSrc = './assets/icons/python-icon.svg'"
-              >
-
-            </div>
-          </a>
-
-        </div>
-        <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-4 mb-lg-5">
-          
-          <a class="block__16443 text-center d-block">
-            <span class="custom-icon mx-auto"><span class="icon-line-laptop d-block"></span></span>
-            <h3>Frontend Engineering</h3>
-            <p>I delight in the technical challenge of turning a beautiful UI design into working and functional code.</p>
-            <div class="services-social">
-              <img [src]="ngSrc"
-              data-toggle="tooltip" data-placement="top" title="Angular"
-              (mouseover)="ngSrc = './assets/icons/angular-icon-1_hover.svg'"
-              (mouseout)="ngSrc = './assets/icons/angular-icon-1.svg'"
-              >
-              <img [src]="reactSrc"
-              data-toggle="tooltip" data-placement="top" title="React"
-              (mouseover)="reactSrc = './assets/icons/react_hover.svg'"
-              (mouseout)="reactSrc = './assets/icons/react.svg'"
-              >
-              <img [src]="jQuerySrc"
-              data-toggle="tooltip" data-placement="top" title="jQuery"
-              (mouseover)="jQuerySrc = './assets/icons/jQuery-icon_hover.svg'"
-              (mouseout)="jQuerySrc = './assets/icons/jQuery-icon.svg'"
-              >
-              <img [src]="bsSrc"
-              data-toggle="tooltip" data-placement="top" title="Bootstrap5"
-              (mouseover)="bsSrc = './assets/icons/bootstrap-icon_hover.svg'"
-              (mouseout)="bsSrc = './assets/icons/bootstrap-icon.svg'">
-              <img [src]="matSrc"
-              data-toggle="tooltip" data-placement="top" title="Material UI"
-              (mouseover)="matSrc = './assets/icons/material-icon_hover.svg'"
-              (mouseout)="matSrc = './assets/icons/material-icon.svg'"
-              >
-              <img [src]="sassSrc"
-              data-toggle="tooltip" data-placement="top" title="SASS"
-              (mouseover)="sassSrc = './assets/icons/sass-icon_hover.svg'"
-              (mouseout)="sassSrc = './assets/icons/sass-icon.svg'"
-              >
-              <!-- <img [src]="imgSrc"
-              (mouseover)="imgSrc = 'http://www.impresabaraldo.it/Blog/wp-content/uploads/2015/05/casa-ecologica-vicenza.jpg'"
-              (mouseout)="imgSrc = 'https://www.ediltecnico.it/wp-content/uploads/2017/06/casa-300x223.png'"> -->
-              
-            </div>
-          </a>            
-
-        </div>
-        <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-4 mb-lg-5">
-          
-          <a class="block__16443 text-center d-block">
-            <span class="custom-icon mx-auto"><span class="icon-server d-block"></span></span>
-            <h3>Backend Engineering</h3>
-            <p>The front-end is only half the equation. I enjoy creating REST Apis and structuring the backend following design patterns.
-            </p>
-            <div class="services-social">
-              <img [src]="aspnetSrc"
-              data-toggle="tooltip" data-placement="top" title="Asp.net"
-              (mouseover)="aspnetSrc = './assets/icons/aspnet-icon_hover.svg'"
-              (mouseout)="aspnetSrc = './assets/icons/aspnet-icon.svg'"
-              >
-              <img [src]="csharpSrc"
-              data-toggle="tooltip" data-placement="top" title="C#"
-              (mouseover)="csharpSrc = './assets/icons/csharp-icon_hover.svg'"
-              (mouseout)="csharpSrc = './assets/icons/csharp-icon.svg'"
-              >
-              <img [src]="expressSrc"
-              data-toggle="tooltip" data-placement="top" title="Express"
-              (mouseover)="expressSrc = './assets/icons/express-icon2_hover.svg'"
-              (mouseout)="expressSrc = './assets/icons/express-icon2.svg'"
-              >
-              <img [src]="nodejsSrc"
-              data-toggle="tooltip" data-placement="top" title="Node.JS"
-              (mouseover)="nodejsSrc = './assets/icons/nodejs-icon_hover.svg'"
-              (mouseout)="nodejsSrc = './assets/icons/nodejs-icon.svg'"
-              >
-              <img [src]="socketIOSrc"
-              data-toggle="tooltip" data-placement="top" title="Socket.io"
-              (mouseover)="socketIOSrc = './assets/icons/socket.io-icon_hover.svg'"
-              (mouseout)="socketIOSrc = './assets/icons/socket.io-icon.svg'"
-              >
-            </div>
-          </a>            
-
-        </div>
-        <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-4 mb-lg-5">
-          
-          <a class="block__16443 text-center d-block">
-            <span class="custom-icon mx-auto"><span class="icon-database d-block"></span></span>
-            <h3>Databases</h3>
-            <p>Good data storage relies on a robust database, and I can interface with relational and non-relational databases.</p>
-            <div class="services-social">
-              <img data-toggle="tooltip" data-placement="top" title="Sql" 
-              [src]="sqlSrc"
-              (mouseover)="sqlSrc = './assets/icons/sql-icon_hover.svg'"
-              (mouseout)="sqlSrc = './assets/icons/sql-icon.svg'"
-              >
-              <img data-toggle="tooltip" data-placement="top" title="MongoDB" 
-              [src]="mongodbSrc"
-              (mouseover)="mongodbSrc = './assets/icons/mongodb-icon_hover.svg'"
-              (mouseout)="mongodbSrc = './assets/icons/mongodb-icon.svg'"
-              >
-              <img 
-              data-toggle="tooltip" data-placement="top" title="PostGres QL" 
-              [src]="postgresSrc"
-              (mouseover)="postgresSrc = './assets/icons/postgresql-icon_hover.svg'"
-              (mouseout)="postgresSrc = './assets/icons/postgresql-icon.svg'"
-              >
-              <img 
-              data-toggle="tooltip" data-placement="top" title="Bash" 
-              [src]="bashSrc"
-              (mouseover)="bashSrc = './assets/icons/bash-icon_hover.svg'"
-              (mouseout)="bashSrc = './assets/icons/bash-icon.svg'"
-              >
-            </div>
-          </a>
-
-        </div>
-        <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-4 mb-lg-5">
-          
-          <a class="block__16443 text-center d-block">
-            <span class="custom-icon mx-auto"><span class="icon-line-tools d-block"></span></span>
-            <h3>Visual Design</h3>
-            <p>Borrowing from my experience in Architecture, I have an eye for detail and advanced proficiencies in graphics editing software.
-            </p>
-            <div class="services-social">
-              <img [src]="aiSrc"
-              data-toggle="tooltip" data-placement="top" title="Illustrator" 
-              (mouseover)="aiSrc = './assets/icons/illustrator-icon_hover.svg'"
-              (mouseout)="aiSrc = './assets/icons/illustrator-icon.svg'"
-              >
-              <img [src]="psSrc"
-              data-toggle="tooltip" data-placement="top" title="Photoshop" 
-              (mouseover)="psSrc = './assets/icons/photoshop-icon_hover.svg'"
-              (mouseout)="psSrc = './assets/icons/photoshop-icon.svg'"
-              >
-            </div>
-          </a>
-
-        </div>
-        <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-4 mb-lg-5">
-          
-          <a class="block__16443 text-center d-block">
-            <span class="custom-icon mx-auto"><span class="icon-playlist_add_check d-block"></span></span>
-            <h3>Testing & Quality Assurance</h3>
-            <p class="d-sm-block">I'm focused on creating robust testing environments and ensuring code passes tests during CI/CD</p>
-            <div class="services-social">
-              <img [src]="jestSrc"
-              data-toggle="tooltip" data-placement="top" title="Jest" 
-              (mouseover)="jestSrc = './assets/icons/jest-icon_hover.svg'"
-              (mouseout)="jestSrc = './assets/icons/jest-icon.svg'"
-              >
-              <img [src]="karmaSrc"
-              data-toggle="tooltip" data-placement="top" title="Karma" 
-              (mouseover)="karmaSrc = './assets/icons/karma-icon_hover.svg'"
-              (mouseout)="karmaSrc = './assets/icons/karma-icon.svg'"
-              >
-              <img [src]="chaiSrc"
-              data-toggle="tooltip" data-placement="top" title="Chai" 
-              (mouseover)="chaiSrc = './assets/icons/chai-icon_hover.svg'"
-              (mouseout)="chaiSrc = './assets/icons/chai-icon.svg'"
-              >
-              <img [src]="dockerSrc"
-              data-toggle="tooltip" data-placement="top" title="Docker" 
-              (mouseover)="dockerSrc = './assets/icons/docker-icon_hover.svg'"
-              (mouseout)="dockerSrc = './assets/icons/docker-icon.svg'"
-              >
-            </div>
-          </a>
-
-        </div>
-      </div>
-<!-- 
-      <div class="row">
-        <div class="col-12 text-center">
-          <a href="#" class="btn btn-primary btn-md">View All Services</a>
-        </div>
-      </div> -->
     </div>
-  </section>
+    <div class="row">
+      <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-4 mb-lg-5" *ngFor="let skill of skills">
+        <a class="block__16443 text-center d-block">
+          <span class="custom-icon mx-auto"><span [attr.class]="skill.icon + ' d-block'"></span></span>
+          <h3>{{ skill.title }}</h3>
+          <p>{{ skill.description }}</p>
+          <div class="services-social">
+            <img *ngFor="let icon of skill.icons"
+                 [src]="src(icon)"
+                 [alt]="icon.title"
+                 data-toggle="tooltip" data-placement="top" [title]="icon.title"
+                 (mouseenter)="icon.hover = true"
+                 (mouseleave)="icon.hover = false">
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
