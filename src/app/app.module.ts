@@ -14,6 +14,7 @@ import { FooterComponent } from './shared/footer/footer.component';
 import { BlogPostComponent } from './pages/blog-post/blog-post.component';
 import { TargetBlankDirective } from './directives/target-blank.directive';
 import { MbTerminalComponent } from './pages/mb-terminal/mb-terminal.component';
+import { CvComponent } from './pages/cv/cv.component';
 
 @NgModule({
   declarations: [
@@ -28,7 +29,8 @@ import { MbTerminalComponent } from './pages/mb-terminal/mb-terminal.component';
     FooterComponent,
     BlogPostComponent,
     TargetBlankDirective,
-    MbTerminalComponent
+    MbTerminalComponent,
+    CvComponent
   ],
   imports: [
     BrowserModule,

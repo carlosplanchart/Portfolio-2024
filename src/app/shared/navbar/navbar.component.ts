@@ -1,5 +1,6 @@
 import { Component, OnInit, ViewChild, ElementRef, AfterViewInit } from '@angular/core';
 import { ViewportScroller } from '@angular/common';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-navbar',
@@ -8,7 +9,7 @@ import { ViewportScroller } from '@angular/common';
 })
 export class NavbarComponent implements AfterViewInit {
 
-  constructor(private scroller: ViewportScroller) { }
+  constructor(private scroller: ViewportScroller, private router: Router) { }
 
   @ViewChild('homeButton') homeButton!: ElementRef;
 
@@ -24,11 +25,17 @@ export class NavbarComponent implements AfterViewInit {
   }
 
   goToSection(str: string){
-    document.getElementById(str)!.scrollIntoView({
+    const scroll = () => document.getElementById(str)?.scrollIntoView({
       behavior: "smooth",
       block: "start",
       inline: "nearest"
     });
+    if (document.getElementById(str)) {
+      scroll();
+    } else {
+      // On another route (e.g. /cv): go home first, then scroll
+      this.router.navigate(['/']).then(() => setTimeout(scroll, 100));
+    }
   }
 
 }

@@ -1,0 +1,55 @@
+<section class="cv-banner slanted">
+  <div class="container text-center">
+    <h3 class="section-title-sub">Extended CV</h3>
+    <h1 class="cv-banner-title">Carlos Planchart</h1>
+    <p class="cv-banner-sub">Full-Stack Developer · AI-Assisted Software Engineering</p>
+    <p class="mt-4">
+      <a href="./assets/pdfs/CV_CarlosPlanchart.pdf" class="btn btn-outline-white btn-md" download>Download PDF</a>
+      <a routerLink="/" class="btn btn-outline-white btn-md ml-2">Back to site</a>
+    </p>
+  </div>
+</section>
+
+<section class="site-section cv-body">
+  <div class="container">
+    <div class="cv-paper">
+
+      <p class="cv-contact">
+        Barcelona, Spain ·
+        <a href="mailto:carlos_planchart@live.com">carlos_planchart@live.com</a> ·
+        <a href="https://www.linkedin.com/in/carlos-planchart/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+        <a href="https://github.com/carlosplanchart" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
+
+      <h2 class="cv-heading">Profile</h2>
+      <p>Full-stack developer with nearly 5 years of experience building enterprise web applications in Angular, React and .NET, currently on an international underwriting platform at Zurich Insurance. My recent work centres on using generative AI across the software development lifecycle (SDLC), with Claude and GitHub Copilot used for specification, coding, testing, code review and documentation. Before software I spent 7 years as an architect at international firms in New York, which gave me a strong eye for design, systems thinking and delivery under tight deadlines.</p>
+
+      <h2 class="cv-heading">Skills</h2>
+      <dl class="cv-skills">
+        <ng-container *ngFor="let s of skills">
+          <dt>{{ s.area }}</dt>
+          <dd>{{ s.items }}</dd>
+        </ng-container>
+      </dl>
+
+      <h2 class="cv-heading">Experience</h2>
+      <article class="cv-job" *ngFor="let job of jobs">
+        <h3>{{ job.title }} — {{ job.company }}</h3>
+        <p class="cv-meta">{{ job.place }} · {{ job.dates }}</p>
+        <p class="cv-stack" *ngIf="job.stack">{{ job.stack }}</p>
+        <ul>
+          <li *ngFor="let b of job.bullets">{{ b }}</li>
+        </ul>
+      </article>
+
+      <h2 class="cv-heading">Education and training</h2>
+      <ul class="cv-edu">
+        <li *ngFor="let e of education"><strong>{{ e.title }}</strong> — {{ e.where }} · {{ e.dates }}</li>
+      </ul>
+
+      <h2 class="cv-heading">Languages</h2>
+      <p>English (native) · Spanish (B2) · Catalan (A2)</p>
+
+    </div>
+  </div>
+</section>
