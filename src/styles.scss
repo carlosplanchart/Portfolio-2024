@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* CV page: footer (and its slanted top edge) use the same gradient as the CV header.
+   Both boxes span the full width and the gradient is horizontal, so they line up seamlessly. */
+$cv-gradient: linear-gradient(90deg, #e08891 0%, #c9626e 55%, #b24a57 100%);
+
+body.cv-page .site-footer.slanted-footer {
+  background: $cv-gradient;
+
+  &:before {
+    background: $cv-gradient;
+  }
+}

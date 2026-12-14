@@ -1,7 +1,8 @@
 .cv-banner {
   position: relative;
   overflow: hidden;
-  background: #AD1F23; // same red as the Skills icon circles
+  // Soft rose gradient, light on the left to deeper on the right
+  background: linear-gradient(90deg, #e08891 0%, #c9626e 55%, #b24a57 100%);
   color: #fff;
   padding: 150px 0 170px; // extra bottom space for the slanted edge
 

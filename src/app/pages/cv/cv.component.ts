@@ -1,11 +1,15 @@
-import { Component } from '@angular/core';
+import { Component, OnDestroy, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-cv',
   templateUrl: './cv.component.html',
   styleUrls: ['./cv.component.scss']
 })
-export class CvComponent {
+export class CvComponent implements OnInit, OnDestroy {
+  // Lets global styles (styles.scss) restyle the shared footer on this page only
+  ngOnInit(): void { document.body.classList.add('cv-page'); }
+  ngOnDestroy(): void { document.body.classList.remove('cv-page'); }
+
   skills = [
     { area: 'Generative AI', items: 'Claude (Claude Code), GitHub Copilot, prompt and context engineering, AI-assisted SDLC (spec → code → tests → review → docs), human-in-the-loop code review' },
     { area: 'Frontend', items: 'Angular, React, Svelte, TypeScript, RxJS, MobX, Angular Material, Sass, Bootstrap 5' },
